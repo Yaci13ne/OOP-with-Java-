@@ -1,0 +1,24 @@
+
+class Serie extends Video {
+int nombreSaisons;
+// Contructeur
+
+Serie(String titre,int nbrSaisons)
+{
+	super(titre);
+	this.nombreSaisons=nbrSaisons;
+	
+}
+public int comparerA (Object o)
+{ if(o instanceof Serie)
+{
+Serie b = (Serie) o;
+if(this.durée > o.durée) return PLUSGRANDE;
+
+if(this.durée < o.durée) return PLUSPETITE;
+		
+else return EGALE;
+
+}
+ 
+}

@@ -1,0 +1,11 @@
+
+public class Principale {
+  public static void main(String [] args) {
+	  
+	  Garage g1 = new Garage();
+	  
+	  
+	  
+  }
+
+}

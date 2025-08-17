@@ -1,0 +1,20 @@
+import java.util.ArrayList;
+
+import b.B;
+
+public class Garage {
+ static int capacitéGarage = 10; 
+ 
+ ArrayList <Voiture> aL = new ArrayList<>();
+ void ajouter(Voiture v )
+ { aL.add(v);
+	 
+ }
+ 
+	
+ for(Voiture v : aL) {
+	 if(v instanceof )
+ }
+ 
+ 
+}

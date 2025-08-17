@@ -1,0 +1,33 @@
+Q1.
+
+Create a class Human that has three instance variables:
+
+name (String)
+
+age (int)
+
+weight (double)
+
+Provide a constructor to initialize these variables.
+
+Q2.
+
+Add two methods to the Human class:
+
+eat() → prints "<name> is eating"
+
+drink() → prints "<name> is drinking *burp*"
+
+Q3.
+
+Write a Main class that:
+
+Creates two objects of the Human class:
+
+"Rick", 65 years old, weight 70
+
+"Morty", 16 years old, weight 50
+
+Calls the drink() method on Rick.
+
+Calls the eat() method on Morty.

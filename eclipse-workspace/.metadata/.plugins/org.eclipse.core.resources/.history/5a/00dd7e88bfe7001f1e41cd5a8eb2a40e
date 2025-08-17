@@ -1,0 +1,77 @@
+
+
+// La classe Video implémente l’interface Comparable
+class abstract Video implements Comparable {
+// Constantes de classes à utiliser dans la comparaison de vidéos
+// Ces constantes vous servirons à dire quelle est la vidéo la plus longue ou
+// la plus courte. Si la vidéo est une série, vous comparerez les nombres de
+// saisons et s’il s’agit de films vous comparerez les durées.
+ public static final int PLUSPETITE=1;
+public static final int PLUSGRANDE=-1;
+public static final int EGALE=0;
+String titre;
+//Constructeur
+
+public Video(String titre) {
+	this.titre=titre;
+	
+}
+
+
+
+
+
+
+
+// Redéfinissez toString() en utilisant la méthode getClass().getName() pour
+// retourner le type de la vidéo (Film ou Serie) puis son titre
+public static String toString(){
+return "Informations sur "+getClass().getName() +// Film ou Serie
+": \n" +"\tTitre: "+titre+"\n" ;
+}
+}
+
+// Complétez toString() pour prendre en compte la durée
+public String toString(){
+  return super.toString() + "Durée : "+durée;
+}
+}
+
+
+
+
+
+
+
+
+class PP {
+public static void main(String[] args) {
+Video v1 = new Film ("Le seigneur des anneaux",2.58);
+Video v2 = new Film ("Terminator",1.48);
+Video v3 = new Serie ("Dr House",8);
+// Création d’une Vidéothèque
+Vidéothèque v4 = new Vidéothèque();
+// Ajout des vidéos v1, v2 et v3 dans la Vidéothèque
+v4.ajouter(v1);
+v4.ajouter(v2);
+v4.ajouter(v3);
+
+// Affichage de la liste des films de la Vidéothèque______
+
+
+v4.listerFilm();
+
+
+//v1 (titre) est plus long (ou plus petit) que v2 (titre)
+int cmp = v2.comparer(v1);
+
+if(cmp == -1)
+ System.out.println("v2 est plus petit que v1");
+if(cmp==1)
+	System.out.println("v2 est plus long que v1 ");
+
+else
+	System.out.println("sont egale");
+
+}
+}

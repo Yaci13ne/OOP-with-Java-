@@ -1,0 +1,16 @@
+
+public class Voiture {
+	String marque ;
+	int annee;
+	public Voiture(String marque, int annee) {
+		super();
+		this.marque = marque;
+		this.annee = annee;
+	}
+	
+	void afficherDetails()
+	{
+		System.out.println("la marque "+marque+",l annee "+annee);
+	}
+
+}

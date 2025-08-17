@@ -1,0 +1,35 @@
+Q1.
+
+Write a class Math with the following:
+
+An instance variable val (int).
+
+Two constructors:
+
+A parameterized constructor to initialize val.
+
+A default constructor.
+
+Q2.
+
+In the Math class, implement the following methods:
+
+Math addition(Math n1, Math n2) → takes two Math objects, adds their val attributes, and returns a new Math object containing the result.
+
+Math multip(Math a2) → multiplies the calling object’s val with another Math object’s val, and returns a new Math object with the product.
+
+Q3.
+
+Create a Main class that contains:
+
+A static method add(int a, int b) that returns the sum of two integers.
+
+In the main method:
+
+Call add(54, 6) and print the result.
+
+Create two Math objects (n1 = 3, n2 = 10).
+
+Use an instance method to add them, and print both the resulting object reference and its val.
+
+Create two more Math objects (a1 = 4, a2 = 5), multiply them using the instance method, and print the result.

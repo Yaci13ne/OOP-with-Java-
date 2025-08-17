@@ -1,0 +1,20 @@
+
+public class VoitureDeSport {
+private int VitesseMax;
+
+public int getVitesseMax() {
+	return VitesseMax;
+}
+
+public void setVitesseMax(int vitesseMax) {
+	VitesseMax = vitesseMax;
+}
+
+@Override
+public String toString() {
+	return "VoitureDeSport [VitesseMax=" + VitesseMax + "]";
+}
+
+
+
+}

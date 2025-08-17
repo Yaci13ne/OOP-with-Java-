@@ -1,0 +1,24 @@
+package exo02;
+
+public class bank {
+	private int money;
+
+	public int getMoney() {
+		return money;
+	}
+
+	public void setMoney(int money) {
+		this.money = money;
+	}
+
+	
+	void deposite(int m)
+	{
+		if(m<0) { System.out.println("Cant deposite "+money);
+		return;}
+		
+		this.money +=m;
+		
+	}
+
+}

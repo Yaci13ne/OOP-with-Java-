@@ -1,0 +1,40 @@
+import java.util.*;
+
+public class Main2 {
+	public static <T> int findFirstOccurrence(List<T> list, T cible) {
+	    if (list == null || list.isEmpty()) {
+	        return -1;
+	    }
+	    for (int i = 0; i < list.size(); i++) {
+	        if (list.get(i).equals(cible)) {
+	            return i;
+	        }
+	    }
+	    return -1;
+	}
+
+	
+	
+	public static void main(String[] args) {
+		List<Integer> intList = Arrays.asList(1, 2, 3, 4, 3, 5);
+        System.out.print("Entrez un nombre à rechercher : ");
+        
+        Scanner scanner = new Scanner(System.in);
+       
+        int cibleInt = scanner.nextInt();
+        int i = findFirstOccurrence(intList, cibleInt);
+        System.out.println("Première occurrence de " + cibleInt+ " : " + i);	
+        /********************************************************************************/
+        List<String> strList = Arrays.asList("pomme", "banane", "orange", "banane");
+        scanner.nextLine(); // Vider le buffer
+        System.out.print("Entrez un mot à rechercher : ");
+        String targetStr = scanner.nextLine();
+        int indexStr = findFirstOccurrence(strList, targetStr);
+        System.out.println("Première occurrence de \"" + targetStr + "\" : " + indexStr);
+        
+        
+        
+
+	}
+
+}

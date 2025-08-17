@@ -1,0 +1,6 @@
+
+public class Garage {
+ static int capacitéGarage = 10; 
+ 
+ ArrayList aL = new ArrayList();
+}

@@ -1,0 +1,14 @@
+
+public class Principale {
+  public static void main(String [] args) {
+	  
+	  Garage g1 = new Garage();
+	  VoitureFamiliale ff1 = new VoitureFamiliale("honda",2005);
+	  VoitureDeSport fs1 = new VoitureDeSport("supra",2011);
+	  
+	  g1.ajouter(null);
+	  
+	  
+  }
+
+}

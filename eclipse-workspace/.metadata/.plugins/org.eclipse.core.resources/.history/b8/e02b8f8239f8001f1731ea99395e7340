@@ -1,0 +1,19 @@
+import java.util.ArrayList;
+
+
+public class Garage {
+ static int capacitéGarage = 10; 
+ 
+ ArrayList <Voiture> aL = new ArrayList<>();
+ void ajouter(Voiture v )
+ { aL.add(v);
+	 
+ }
+ 
+	
+ for(Voiture v : aL) {
+	 System.out.println(v.toString());
+ }
+ 
+ 
+}
